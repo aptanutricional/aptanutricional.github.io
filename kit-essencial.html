@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Essencial de Boas Práticas | Apta Assessoria Nutricional</title>
+<meta name="description" content="26 planilhas de controle e 31 POPs ilustrados baseados na RDC 216/2004, prontos para a sua consultoria. R$ 47 com acesso imediato.">
+<meta property="og:title" content="Kit Essencial de Boas Práticas | Apta">
+<meta property="og:description" content="Pare de montar planilha do zero para cada cliente. 26 planilhas + 31 POPs ilustrados por R$ 47.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230E3B43'/%3E%3Cpath d='M17.5 50 L32 15 L46.5 50' stroke='%23fff' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M24 38.5 L29.5 44 L42.5 30.5' stroke='%235FD3A6' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{
+  --petroleo:#0E3B43; --verde:#0D7A69; --menta:#5FD3A6; --menta-claro:#D6F0E4;
+  --creme:#F5F1E8; --bege:#ECE4D2; --ambar:#E8A33A; --texto:#3C5458; --suave:#6E8082; --branco:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;font-size:17px;overflow-x:hidden}
+h1,h2,h3,.btn,.preco{font-family:Poppins,sans-serif;color:var(--petroleo);line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0;position:relative}
+.eyebrow{display:inline-block;font-family:Poppins;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);margin-bottom:14px}
+.barra{width:64px;height:8px;border-radius:8px;background:var(--menta);margin-bottom:22px}
+h2{font-size:clamp(28px,4.4vw,42px);font-weight:700;margin-bottom:14px}
+h2 em{font-style:normal;color:var(--verde)}
+.lead{font-size:clamp(17px,2.2vw,20px);max-width:620px}
+
+/* header */
+header{padding:20px 0;position:relative;z-index:2}
+header .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:42px;height:42px}
+.logo b{font-family:Poppins;font-weight:700;font-size:26px;color:var(--petroleo);letter-spacing:-.02em;line-height:1}
+.logo small{display:block;font-family:Poppins;font-weight:500;font-size:8.5px;letter-spacing:.2em;color:var(--verde);margin-top:3px}
+.link-topo{font-family:Poppins;font-weight:600;font-size:15px;color:var(--verde);text-decoration:none}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--verde);color:var(--branco);font-weight:600;font-size:18px;padding:18px 34px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px -10px rgba(13,122,105,.6);transition:transform .15s,background .15s}
+.btn:hover{background:#0b6858;transform:translateY(-2px)}
+.btn.menta{background:var(--menta);color:var(--petroleo);box-shadow:0 10px 24px -10px rgba(95,211,166,.7)}
+.btn.menta:hover{background:#4fc596}
+.btn.contorno{background:transparent;color:var(--petroleo);border:2px solid var(--petroleo);box-shadow:none;padding:14px 26px;font-size:16px}
+.nota{font-size:14px;color:var(--suave);margin-top:14px}
+
+/* hero */
+.hero{padding:30px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--menta-claro);right:-200px;top:-260px;z-index:0}
+.hero::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--bege);left:-150px;bottom:-150px;z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,62px);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--verde)}
+.hero .lead{margin-bottom:30px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.selo{background:var(--branco);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500;color:var(--petroleo);display:flex;align-items:center;gap:8px}
+.selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--menta)}
+
+/* mockup planilha */
+.mock{background:var(--branco);border-radius:28px;padding:22px;box-shadow:0 30px 60px -30px rgba(14,59,67,.35);transform:rotate(2deg)}
+.mock-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.mock-top b{font-family:Poppins;font-size:15px;color:var(--petroleo)}
+.tag{font-size:11px;font-weight:600;background:var(--menta-claro);color:var(--verde);padding:4px 10px;border-radius:999px}
+.mock table{width:100%;border-collapse:collapse;font-size:13px}
+.mock th{background:var(--petroleo);color:#fff;font-weight:500;padding:8px;text-align:left}
+.mock th:first-child{border-radius:10px 0 0 10px}.mock th:last-child{border-radius:0 10px 10px 0}
+.mock td{padding:8px;border-bottom:1px solid #EEF0EC}
+.ok{color:var(--verde);font-weight:600}.alerta{color:#C27A12;font-weight:600}
+.mock-pop{margin-top:16px;display:flex;gap:10px}
+.mock-pop div{flex:1;background:var(--creme);border-radius:14px;padding:12px;font-size:12px}
+.mock-pop span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--verde);color:#fff;font-weight:700;font-size:11px;margin-bottom:6px}
+
+/* dor */
+.dor{background:var(--petroleo);color:#D9E6E4}
+.dor h2{color:#fff}.dor h2 em{color:var(--menta)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.dor-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px}
+.dor-card b{display:block;font-family:Poppins;color:#fff;font-size:19px;margin-bottom:8px}
+
+/* para quem */
+.cards{display:grid;gap:16px;margin-top:34px}
+.card{background:var(--branco);border-radius:22px;padding:22px 24px;display:flex;gap:18px;align-items:flex-start}
+.num{flex:0 0 46px;height:46px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-family:Poppins;font-weight:700;font-size:18px}
+.card b{font-family:Poppins;color:var(--petroleo);font-size:19px;display:block;margin-bottom:2px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* conteudo */
+.conteudo{background:var(--branco)}
+.itens{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.item{background:var(--creme);border-radius:24px;padding:26px 22px}
+.item .big{font-family:Poppins;font-weight:700;font-size:48px;color:var(--verde);line-height:1}
+.item b{font-family:Poppins;color:var(--petroleo);font-size:18px;display:block;margin:8px 0 6px}
+.item p{font-size:15px}
+.controles{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.controles span{background:var(--menta-claro);color:var(--petroleo);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px}
+
+/* como */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;counter-reset:p}
+.passo{background:var(--branco);border-radius:24px;padding:26px}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--menta);color:var(--petroleo);font-family:Poppins;font-weight:700;margin-bottom:14px}
+.passo b{font-family:Poppins;color:var(--petroleo);font-size:19px;display:block;margin-bottom:6px}
+
+/* oferta */
+.oferta{padding:80px 0}
+.oferta-box{background:var(--petroleo);border-radius:36px;padding:52px 44px;color:#D9E6E4;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.oferta-box::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#164A53;right:-140px;top:-120px}
+.oferta-box>*{position:relative;z-index:1}
+.oferta-box h2{color:#fff}
+.oferta-box ul{list-style:none;margin-top:20px}
+.oferta-box li{padding:8px 0 8px 34px;position:relative}
+.oferta-box li::before{content:"";position:absolute;left:0;top:13px;width:20px;height:12px;border-left:4px solid var(--menta);border-bottom:4px solid var(--menta);transform:rotate(-45deg)}
+.preco-box{background:var(--branco);border-radius:28px;padding:34px 30px;text-align:center;color:var(--texto)}
+.preco-box .de{font-size:15px;color:var(--suave)}
+.preco{font-size:72px;font-weight:700;color:var(--petroleo);margin:6px 0 4px;letter-spacing:-.03em}
+.preco small{font-size:28px;vertical-align:top;margin-right:4px}
+.preco-box .btn{width:100%;margin-top:18px}
+.garantia{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px;color:var(--suave);margin-top:16px}
+
+/* outros */
+.outros{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.prod{background:var(--branco);border-radius:24px;padding:24px;display:flex;flex-direction:column}
+.prod b{font-family:Poppins;color:var(--petroleo);font-size:18px;margin-bottom:6px}
+.prod p{font-size:15px;flex:1}
+.prod .v{font-family:Poppins;font-weight:700;font-size:28px;color:var(--verde);margin:14px 0 4px}
+.prod .cupom{font-size:13px;color:var(--suave);margin-bottom:12px}
+.prod.destaque{background:var(--menta-claro)}
+.prod .btn{font-size:15px;padding:12px 18px}
+
+/* faq */
+.faq{max-width:760px}
+details{background:var(--branco);border-radius:20px;padding:20px 24px;margin-bottom:12px}
+summary{font-family:Poppins;font-weight:600;color:var(--petroleo);font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--verde);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px}
+
+/* rodape */
+footer{background:var(--petroleo);color:#B9CFCC;padding:46px 0 36px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer .logo b{color:#fff}footer .logo small{color:var(--menta)}
+footer a{color:var(--menta);text-decoration:none}
+.frase{font-family:Poppins;color:#fff;font-size:17px;margin-top:10px}
+
+/* barra fixa mobile */
+.fixa{display:none}
+@media (max-width:860px){
+  section{padding:56px 0}
+  .hero .wrap,.oferta-box{grid-template-columns:1fr}
+  .mock{transform:none;margin-top:10px}
+  .dor-grid,.passos,.grid-2{grid-template-columns:1fr}
+  .itens,.outros{grid-template-columns:1fr 1fr}
+  .oferta-box{padding:36px 22px;border-radius:28px}
+  .fixa{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(245,241,232,.96);backdrop-filter:blur(8px);padding:12px 16px;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #E4DDCD;transform:translateY(110%);transition:transform .25s}
+  .fixa.on{transform:none}
+  .fixa b{font-family:Poppins;color:var(--petroleo);font-size:15px;line-height:1.2}
+  .fixa .btn{padding:12px 20px;font-size:15px}
+  body{padding-bottom:20px}
+}
+@media (max-width:520px){
+  .itens,.outros{grid-template-columns:1fr}
+  .btn{width:100%}
+  .link-topo{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="simbolo" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#0E3B43"/><path d="M17.5 50 L32 15 L46.5 50" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 38.5 L29.5 44 L42.5 30.5" stroke="#5FD3A6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="simbolo-claro" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#FFFFFF"/><path d="M17.5 50 L32 15 L46.5 50" stroke="#0E3B43" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 38.5 L29.5 44 L42.5 30.5" stroke="#0D7A69" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg><use href="#simbolo"/></svg><span><b>apta</b><small>ASSESSORIA NUTRICIONAL</small></span></a>
+    <a class="link-topo" href="#oferta">Quero o kit →</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Para nutricionistas consultores</span>
+      <h1>Pare de montar planilha <em>do zero</em> para cada cliente.</h1>
+      <p class="lead">O Kit Essencial de Boas Práticas traz 26 planilhas de controle e 31 POPs ilustrados, baseados na RDC 216/2004, prontos para organizar a sua consultoria.</p>
+      <a class="btn" data-link="kit" href="#oferta">Quero o kit por R$ 47</a>
+      <p class="nota">Pagamento seguro pela Hotmart · acesso imediato</p>
+      <div class="selos"><span class="selo">RDC 216/2004</span><span class="selo">Fórmulas prontas</span><span class="selo">Feito por nutricionistas</span></div>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="mock-top"><b>Controle de temperatura</b><span class="tag">Planilha</span></div>
+      <table>
+        <tr><th>Data</th><th>Equipamento</th><th>°C</th><th>Status</th></tr>
+        <tr><td>14/12</td><td>Câmara fria</td><td>3,2</td><td class="ok">Conforme</td></tr>
+        <tr><td>14/12</td><td>Geladeira 2</td><td>4,8</td><td class="ok">Conforme</td></tr>
+        <tr><td>15/12</td><td>Freezer</td><td>-14</td><td class="ok">Conforme</td></tr>
+        <tr><td>15/12</td><td>Balcão frio</td><td>11,5</td><td class="alerta">Verificar</td></tr>
+      </table>
+      <div class="mock-pop">
+        <div><span>1</span><br>Retire os resíduos</div>
+        <div><span>2</span><br>Lave com detergente</div>
+        <div><span>3</span><br>Aplique o sanitizante</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="wrap">
+    <div class="barra"></div>
+    <h2>Consultoria boa não pode <em>morrer na formatação</em>.</h2>
+    <p class="lead">Quem atende restaurantes, lanchonetes e UANs conhece a rotina:</p>
+    <div class="dor-grid">
+      <div class="dor-card"><b>Horas no computador</b>Cada cliente novo vira dias montando planilhas e POPs antes da primeira visita.</div>
+      <div class="dor-card"><b>Planilha que ninguém preenche</b>Documento complicado demais não entra na rotina da cozinha e o registro não existe.</div>
+      <div class="dor-card"><b>Apontamento na fiscalização</b>Sem registro preenchido, a vigilância sanitária aponta, e quem fica mal é o consultor.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Para quem é</span>
+    <h2>Feito para quem <em>presta consultoria</em></h2>
+    <div class="cards grid-2">
+      <div class="card"><span class="num">1</span><div><b>Nutri começando em consultoria</b>Chegue no primeiro cliente com a parte documental pronta.</div></div>
+      <div class="card"><span class="num">2</span><div><b>RT de restaurante, lanchonete ou UAN</b>Padronize os controles e mantenha os registros em dia.</div></div>
+      <div class="card"><span class="num">3</span><div><b>Quem atende vários clientes</b>Use a mesma base organizada em todas as consultorias.</div></div>
+      <div class="card"><span class="num">4</span><div><b>Quem quer ganhar tempo</b>Menos tempo formatando, mais tempo visitando e vendendo.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="conteudo">
+  <div class="wrap">
+    <span class="eyebrow">O que vem no kit</span>
+    <h2>Tudo o que a rotina de <em>Boas Práticas</em> pede</h2>
+    <div class="itens">
+      <div class="item"><div class="big">26</div><b>Planilhas de controle</b><p>Com fórmulas prontas: é só preencher.</p></div>
+      <div class="item"><div class="big">31</div><b>POPs ilustrados</b><p>Passo a passo visual, fácil para a equipe seguir.</p></div>
+      <div class="item"><div class="big">+</div><b>POPs escritos</b><p>Versão em texto para a pasta de documentos.</p></div>
+      <div class="item"><div class="big">+</div><b>Bônus</b><p>Materiais extras inclusos no kit.</p></div>
+    </div>
+    <div class="controles">
+      <span>Temperatura de equipamentos</span><span>Recebimento de mercadorias</span><span>Higienização</span><span>Controle de pragas</span><span>Reservatório de água</span><span>Saúde dos manipuladores</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Da compra à consultoria <em>no mesmo dia</em></h2>
+    <div class="passos">
+      <div class="passo"><b>Compre pela Hotmart</b>Pagamento seguro, com cartão, Pix ou boleto.</div>
+      <div class="passo"><b>Receba o acesso</b>O link chega no seu e-mail logo após a confirmação.</div>
+      <div class="passo"><b>Leve para o cliente</b>Imprima, preencha e organize a pasta de Boas Práticas.</div>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="oferta-box">
+      <div>
+        <span class="eyebrow" style="color:var(--menta)">Kit Essencial de Boas Práticas</span>
+        <h2>Sua consultoria organizada a partir de hoje</h2>
+        <ul>
+          <li>26 planilhas de controle com fórmulas prontas</li>
+          <li>31 POPs ilustrados</li>
+          <li>POPs escritos</li>
+          <li>Bônus inclusos</li>
+          <li>Baseado na RDC 216/2004</li>
+        </ul>
+      </div>
+      <div class="preco-box">
+        <div class="de">Acesso imediato</div>
+        <div class="preco"><small>R$</small>47</div>
+        <div class="de">pagamento único</div>
+        <a class="btn" data-link="kit" href="#">Comprar agora</a>
+        <div class="garantia"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D7A69" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Garantia de 7 dias pela Hotmart</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Outros materiais da Apta</span>
+    <h2>Quer ir <em>além do essencial</em>?</h2>
+    <div class="outros">
+      <div class="prod"><b>Checklist de Autoinspeção</b><p>111 itens da RDC 216/2004 para guiar cada visita e montar o plano de ação.</p><div class="v">R$ 27</div><div class="cupom">&nbsp;</div><a class="btn contorno" data-link="checklist" href="#">Ver checklist</a></div>
+      <div class="prod"><b>Kit Completo de Boas Práticas</b><p>O kit mais completo para a documentação de Boas Práticas.</p><div class="v">R$ 127</div><div class="cupom">&nbsp;</div><a class="btn contorno" data-link="completo" href="#">Ver kit completo</a></div>
+      <div class="prod"><b>Gestão de UAN</b><p>8 ferramentas para a gestão da unidade de alimentação.</p><div class="v">R$ 97</div><div class="cupom">cupom GESTAO20</div><a class="btn contorno" data-link="gestao" href="#">Ver gestão</a></div>
+      <div class="prod destaque"><b>Combo Total</b><p>Todos os materiais da Apta em um só pacote.</p><div class="v">R$ 157</div><div class="cupom">de R$ 197 com o cupom APTA40</div><a class="btn" data-link="combo" href="#">Quero o combo</a></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap faq">
+    <span class="eyebrow">Perguntas frequentes</span>
+    <h2>Dúvidas</h2>
+    <details><summary>Como recebo o material?</summary><p>Assim que o pagamento é confirmado, a Hotmart envia o acesso para o seu e-mail. Com cartão ou Pix, costuma ser na hora.</p></details>
+    <details><summary>Em que formato vêm os arquivos?</summary><p>As planilhas vêm prontas para preencher, com as fórmulas já configuradas, e os POPs vêm em PDF.</p></details>
+    <details><summary>Posso editar as planilhas?</summary><p>Sim, todos os campos de preenchimento ficam liberados. As fórmulas ficam protegidas para não quebrar os cálculos.</p></details>
+    <details><summary>Serve para qualquer estado?</summary><p>O kit segue a RDC 216/2004, que vale em todo o Brasil. Confira também a norma do seu estado ou município.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia pela Hotmart. Se não for o que esperava, pede o reembolso direto na plataforma.</p></details>
+    <details><summary>Tenho outra dúvida</summary><p>Fala com a gente no <a href="https://wa.me/5561992076114" style="color:var(--verde);font-weight:600">WhatsApp (61) 99207-6114</a>.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html"><svg><use href="#simbolo-claro"/></svg><span><b>apta</b><small>ASSESSORIA NUTRICIONAL</small></span></a>
+      <p class="frase">Nutrição de ponta a ponta: do fogão ao seu bem-estar.</p>
+    </div>
+    <div>
+      <a href="https://instagram.com/aptanutricional">@aptanutricional</a> · <a href="https://wa.me/5561992076114">WhatsApp (61) 99207-6114</a>
+      <p style="margin-top:8px;font-size:13px">© 2026 Apta Assessoria Nutricional</p>
+    </div>
+  </div>
+</footer>
+
+<div class="fixa" id="fixa"><b>Kit Essencial<br>R$ 47</b><a class="btn" data-link="kit" href="#oferta">Comprar agora</a></div>
+
+<script>
+// Links de checkout da Hotmart: troque os textos entre aspas pelos links de cada produto.
+var LINKS = {
+  kit: "https://go.hotmart.com/J108002011O",        // Kit Essencial (R$ 47)
+  checklist: "https://go.hotmart.com/N108012243T",  // Checklist de Autoinspeção (R$ 27)
+  completo: "https://go.hotmart.com/T108012780A",   // Kit Completo (R$ 127)
+  gestao: "https://go.hotmart.com/J108012913H",     // Gestão de UAN (R$ 97)
+  combo: "https://go.hotmart.com/E108013059I"       // Combo Total (R$ 197 / cupom APTA40)
+};
+document.querySelectorAll("[data-link]").forEach(function (a) {
+  var url = LINKS[a.getAttribute("data-link")];
+  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+  else if (a.getAttribute("data-link") !== "kit" || a.getAttribute("href") === "#") { a.href = "#oferta"; }
+});
+var fixa = document.getElementById("fixa"), oferta = document.getElementById("oferta");
+window.addEventListener("scroll", function () {
+  var r = oferta.getBoundingClientRect();
+  var naOferta = r.top < innerHeight && r.bottom > 0;
+  fixa.classList.toggle("on", scrollY > 500 && !naOferta);
+}, { passive: true });
+</script>
+</body>
+</html>
